@@ -1,0 +1,32 @@
+## Build Folders
+bin/
+obj/
+
+## Visual Studio files
+.vs/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+## Rider IDE
+.idea/
+
+## NuGet packages
+*.nupkg
+packages/
+
+## Publish folder
+publish/
+
+## Logs
+*.log
+logs/
+
+## OS generated files
+.DS_Store
+Thumbs.db
+
+## Environment / Secret files
+appsettings.Development.json
+secrets.json
